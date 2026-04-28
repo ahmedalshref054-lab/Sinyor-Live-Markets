@@ -14,6 +14,7 @@
 - **Frontend:** HTML5, CSS3 (Flexbox & Animations).
 - **Logic:** JavaScript (ES6+) باستخدام Async/Await للتعامل مع الـ APIs.
 - **Deployment:** GitHub Pages.
+<img width="904" height="693" alt="image" src="https://github.com/user-attachments/assets/d4a1d0f0-15bb-4e7b-878a-23e45a0e7fb9" />
 
 ## 🔗 معاينة المشروع
 
